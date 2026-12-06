@@ -78,8 +78,31 @@ The skill is correctly installed when:
 - Skill is discoverable at global config directory
 - Not restricted to one project
 
+## Enhanced Reference Integration
+
+This skill integrates with external design reference platforms to accelerate the design intelligence process:
+
+- **Mobbin** — Mobile UI pattern library for iOS and Android design inspiration. Use `@unslop-ui-ux research-mobbin --pattern "<pattern>" --platform "mobile"` to browse proven interaction patterns and avoid anti-patterns.
+- **Squarespace Showcase** — Professional template designs for layout composition, typography, and color palette inspiration. Use `@unslop-ui-ux research-squarespace --category "<category>"` to study well-crafted business, portfolio, and ecommerce sites.
+- **Figma MCP** — Direct design system inspection when available via `@unslop-ui-ux figma-inspect --project <id> --frame <frame-id>`.
+- **craft-anything** — AI-assisted image generation for design concepts and hero visuals when no MCP is available.
+- **ddg web search** — General UI/UX research queries via `@unslop-ui-ux websearch --query "<topic>"`.
+
+All reference gathering follows the Unslop Design Reference Intelligence methodology: identify 2-3 key elements, determine their purpose, adapt principles (not copy), maintain design language consistency, and document decisions.
+
 ## Related Repositories
 
-This skill is complemented by the [unslop-anything](https://github.com/erkamyaman/unslop-anything.git) repository, which contains additional UI/UX engineering skills and utilities:n- **claude/charming-carson-5s0j01** - UI/UX charm and polish enhancementsn- **claude/gallant-einstein-da6nfm** - Design system and token utilitiesn- **claude/nifty-mayer-lr1cx7** - Animation and motion design patternsn- **feat/competitor-gaps** - Competitive analysis and design differentiationn- **feat/style-presets** - Pre-styled component librariesn- **fix-docs-tests-1206** - Documentation and test fixesn- **fix/536-oops-error-all-in-one** - Error handling and debugging utilitiesn- **main** - Core skill maintenance and updatese- **readme-rebuild-1206** - Documentation structure and formattingn- **renovate/actions-checkout-7.x** - Automated dependency updatese
+This skill is complemented by the [unslop-anything](https://github.com/erkamyaman/unslop-anything.git) repository, which contains additional UI/UX engineering skills and utilities:
+
+- **claude/charming-carson-5s0j01** - UI/UX charm and polish enhancements
+- **claude/gallant-einstein-da6nfm** - Design system and token utilities
+- **claude/nifty-mayer-lr1cx7** - Animation and motion design patterns
+- **feat/competitor-gaps** - Competitive analysis and design differentiation
+- **feat/style-presets** - Pre-styled component libraries
+- **fix-docs-tests-1206** - Documentation and test fixes
+- **fix/536-oops-error-all-in-one** - Error handling and debugging utilities
+- **main** - Core skill maintenance and updates
+- **readme-rebuild-1206** - Documentation structure and formatting
+- **renovate/actions-checkout-7.x** - Automated dependency updates
 
 To explore the unslop-anything repository, visit: https://github.com/erkamyaman/unslop-anything.git
