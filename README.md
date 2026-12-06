@@ -1,4 +1,4 @@
-# Unslop UI/UX Engineer
+﻿# Unslop UI/UX Engineer
 
 A globally available OpenCode skill for eliminating AI-generated design slop and producing professional, production-quality interfaces.
 
@@ -77,3 +77,9 @@ The skill is correctly installed when:
 - `@unslop-ui-ux` can be used as a skill reference
 - Skill is discoverable at global config directory
 - Not restricted to one project
+
+## Related Repositories
+
+This skill is complemented by the [unslop-anything](https://github.com/erkamyaman/unslop-anything.git) repository, which contains additional UI/UX engineering skills and utilities:n- **claude/charming-carson-5s0j01** - UI/UX charm and polish enhancementsn- **claude/gallant-einstein-da6nfm** - Design system and token utilitiesn- **claude/nifty-mayer-lr1cx7** - Animation and motion design patternsn- **feat/competitor-gaps** - Competitive analysis and design differentiationn- **feat/style-presets** - Pre-styled component librariesn- **fix-docs-tests-1206** - Documentation and test fixesn- **fix/536-oops-error-all-in-one** - Error handling and debugging utilitiesn- **main** - Core skill maintenance and updatese- **readme-rebuild-1206** - Documentation structure and formattingn- **renovate/actions-checkout-7.x** - Automated dependency updatese
+
+To explore the unslop-anything repository, visit: https://github.com/erkamyaman/unslop-anything.git
